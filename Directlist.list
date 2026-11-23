@@ -1,13 +1,13 @@
 # NAME: directlist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-11-14
+# UPDATED: 2026-11-23
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 14
+# DOMAIN-SUFFIX: 15
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 14
+# TOTAL: 15
 
 # UNKNOWN
 DOMAIN-SUFFIX,kaogujia.com
@@ -33,6 +33,9 @@ DOMAIN-SUFFIX,qishui.com
 
 # DiDi
 DOMAIN-SUFFIX,kuaidadi.com
+
+# Tencent Cloud - Mini Program Gateway
+DOMAIN-SUFFIX,wxgateway.com
 
 # Bank
 DOMAIN-SUFFIX,cmpassport.com
