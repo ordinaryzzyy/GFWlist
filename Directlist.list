@@ -1,13 +1,13 @@
 # NAME: directlist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-11-23
+# UPDATED: 2026-12-05
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 15
+# DOMAIN-SUFFIX: 19
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 15
+# TOTAL: 19
 
 # UNKNOWN
 DOMAIN-SUFFIX,kaogujia.com
@@ -30,6 +30,12 @@ DOMAIN-SUFFIX,fnnas.com
 
 # ByteDance - Qishui Music
 DOMAIN-SUFFIX,qishui.com
+
+# ByteDance - CDN / Volcengine GSLB / RTC
+DOMAIN-SUFFIX,bytecdn.com
+DOMAIN-SUFFIX,ndcpp.com
+DOMAIN-SUFFIX,vegslb.com
+DOMAIN-SUFFIX,bdcgslb.com
 
 # DiDi
 DOMAIN-SUFFIX,kuaidadi.com
