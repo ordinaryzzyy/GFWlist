@@ -1,13 +1,13 @@
 # NAME: gfwlist
 # AUTHOR: forpersonal
-# UPDATED: 2026-12-06
-# DOMAIN: 3
-# DOMAIN-SUFFIX: 21
-# DOMAIN-KEYWORD: 3
+# UPDATED: 2026-11-10
+# DOMAIN: 0
+# DOMAIN-SUFFIX: 14
+# DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 27
+# TOTAL: 14
 # DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
 # IP-ASN,132203,no-resolve
 
@@ -44,18 +44,3 @@ DOMAIN-SUFFIX,qy0.ru
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,fbcdn.net
-
-# Google Gemini / AI Studio
-DOMAIN,ai.google.dev
-DOMAIN,alkalimakersuite-pa.clients6.google.com
-DOMAIN,makersuite.google.com
-DOMAIN-SUFFIX,bard.google.com
-DOMAIN-SUFFIX,deepmind.com
-DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,gemini.google.com
-DOMAIN-SUFFIX,generativeai.google
-DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
-DOMAIN-SUFFIX,apis.google.com
-DOMAIN-KEYWORD,colab
-DOMAIN-KEYWORD,developerprofiles
-DOMAIN-KEYWORD,generativelanguage
