@@ -1,13 +1,13 @@
 # NAME: directlist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-12-05
+# UPDATED: 2026-12-06
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 19
+# DOMAIN-SUFFIX: 21
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 19
+# TOTAL: 21
 
 # UNKNOWN
 DOMAIN-SUFFIX,kaogujia.com
@@ -49,3 +49,7 @@ DOMAIN-SUFFIX,cmpassport.com
 # Download
 DOMAIN-SUFFIX,wn01.download
 DOMAIN-SUFFIX,wcdn.date
+
+# Qingci Games
+DOMAIN-SUFFIX,qcplay.com
+DOMAIN-SUFFIX,qingcigame.com
