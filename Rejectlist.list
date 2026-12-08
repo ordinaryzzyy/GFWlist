@@ -1,13 +1,19 @@
 # NAME: rejectlist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-11-13
-# DOMAIN: 0
-# DOMAIN-SUFFIX: 1
+# UPDATED: 2026-12-09
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 2
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 1
+# TOTAL: 3
 
 # Analytics
 DOMAIN-SUFFIX,app-analytics-services.com
+
+# China Mobile Passport - Telemetry
+DOMAIN,log-h5.cmpassport.com
+
+# TapTap / XD - Telemetry
+DOMAIN-SUFFIX,tapsvc.com

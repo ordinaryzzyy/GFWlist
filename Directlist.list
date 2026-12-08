@@ -2,12 +2,12 @@
 # AUTHOR: ordinaryzzyy
 # UPDATED: 2026-12-09
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 37
+# DOMAIN-SUFFIX: 30
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 37
+# TOTAL: 30
 
 # UNKNOWN
 DOMAIN-SUFFIX,kaogujia.com
@@ -59,19 +59,10 @@ DOMAIN-SUFFIX,wcdn.date
 DOMAIN-SUFFIX,qcplay.com
 DOMAIN-SUFFIX,qingcigame.com
 
-# Domestic PCDN / Live P2P SDK
-DOMAIN-SUFFIX,comfylink.com
-DOMAIN-SUFFIX,qiezibenpao.com
-DOMAIN-SUFFIX,xinqiucc.com
-DOMAIN-SUFFIX,tianwenca.com
-
 # TapTap / XD
 DOMAIN-SUFFIX,taptapdada.com
-DOMAIN-SUFFIX,tapsvc.com
 DOMAIN-SUFFIX,spark.xd.com
 
-# Domestic SDK / CDN
-DOMAIN-SUFFIX,zztfly.com
-DOMAIN-SUFFIX,getui.net
+# Domestic CDN
 DOMAIN-SUFFIX,alyasset.com
 DOMAIN-SUFFIX,gxcould.com

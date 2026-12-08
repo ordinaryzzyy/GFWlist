@@ -1,13 +1,13 @@
 # NAME: rejectdroplist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-12-08
+# UPDATED: 2026-12-09
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 8
+# DOMAIN-SUFFIX: 14
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 9
+# TOTAL: 15
 
 # Umeng
 DOMAIN-SUFFIX,umeng.com
@@ -29,3 +29,13 @@ DOMAIN-SUFFIX,sugar.zhihu.com
 
 # ZXID / Mobile Service
 DOMAIN-SUFFIX,mobileservice.cn
+
+# Domestic PCDN / Live P2P SDK
+DOMAIN-SUFFIX,comfylink.com
+DOMAIN-SUFFIX,qiezibenpao.com
+DOMAIN-SUFFIX,xinqiucc.com
+DOMAIN-SUFFIX,tianwenca.com
+
+# MobTech / Getui SDK
+DOMAIN-SUFFIX,zztfly.com
+DOMAIN-SUFFIX,getui.net
