@@ -1,0 +1,31 @@
+# NAME: rejectdroplist
+# AUTHOR: ordinaryzzyy
+# UPDATED: 2026-12-08
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 8
+# DOMAIN-KEYWORD: 0
+# IP-CIDR: 0
+# IP-CIDR6: 0
+# IP-ASN: 0
+# TOTAL: 9
+
+# Umeng
+DOMAIN-SUFFIX,umeng.com
+DOMAIN-SUFFIX,umengcloud.com
+
+# ByteDance - Pangolin / Volcengine APM
+DOMAIN,api-access.pangolin-sdk-toutiao1.com
+DOMAIN-SUFFIX,apmplus.volces.com
+
+# Xiaohongshu
+DOMAIN-SUFFIX,t2.xiaohongshu.com
+
+# Bilibili
+DOMAIN-SUFFIX,dataflow.biliapi.com
+
+# Zhihu
+DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com
+DOMAIN-SUFFIX,sugar.zhihu.com
+
+# ZXID / Mobile Service
+DOMAIN-SUFFIX,mobileservice.cn

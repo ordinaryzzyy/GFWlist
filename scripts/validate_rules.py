@@ -15,6 +15,7 @@ RULE_FILES = (
     ROOT / "Directlist.list",
     ROOT / "GFWlist.list",
     ROOT / "Rejectlist.list",
+    ROOT / "Rejectdroplist.list",
 )
 RULE_TYPES = {
     "DOMAIN",

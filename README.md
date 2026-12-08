@@ -9,6 +9,7 @@
 | `Directlist.list` | 需要直连的补充规则 | `https://raw.githubusercontent.com/ordinaryzzyy/GFWlist/main/Directlist.list` |
 | `GFWlist.list` | 需要代理的补充规则 | `https://raw.githubusercontent.com/ordinaryzzyy/GFWlist/main/GFWlist.list` |
 | `Rejectlist.list` | 需要拒绝的补充规则 | `https://raw.githubusercontent.com/ordinaryzzyy/GFWlist/main/Rejectlist.list` |
+| `Rejectdroplist.list` | 需要静默丢弃（`REJECT-DROP`）的补充规则 | `https://raw.githubusercontent.com/ordinaryzzyy/GFWlist/main/Rejectdroplist.list` |
 
 这些文件是针对现有规则集的增量补充，不是完整的分流方案。使用时应确保拒绝和直连规则位于兜底代理规则之前。
 
@@ -40,7 +41,16 @@ rule-providers:
     path: ./ruleset/personal-reject.list
     interval: 86400
 
+  personal-rejectdrop:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ordinaryzzyy/GFWlist/main/Rejectdroplist.list
+    path: ./ruleset/personal-rejectdrop.list
+    interval: 86400
+
 rules:
+  - RULE-SET,personal-rejectdrop,REJECT-DROP
   - RULE-SET,personal-reject,REJECT
   - RULE-SET,personal-direct,DIRECT
   - RULE-SET,personal-proxy,PROXY
