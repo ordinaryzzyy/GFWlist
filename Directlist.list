@@ -1,13 +1,13 @@
 # NAME: directlist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-12-06
+# UPDATED: 2026-12-09
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 21
+# DOMAIN-SUFFIX: 37
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 21
+# TOTAL: 37
 
 # UNKNOWN
 DOMAIN-SUFFIX,kaogujia.com
@@ -24,6 +24,7 @@ DOMAIN-SUFFIX,sgcc.com
 
 # NIO
 DOMAIN-SUFFIX,nio.com
+DOMAIN-SUFFIX,nioext.com
 
 # fnOS
 DOMAIN-SUFFIX,fnnas.com
@@ -36,12 +37,16 @@ DOMAIN-SUFFIX,bytecdn.com
 DOMAIN-SUFFIX,ndcpp.com
 DOMAIN-SUFFIX,vegslb.com
 DOMAIN-SUFFIX,bdcgslb.com
+DOMAIN-SUFFIX,volcimagex.net
+DOMAIN-SUFFIX,ecombdimg.com
 
 # DiDi
 DOMAIN-SUFFIX,kuaidadi.com
 
-# Tencent Cloud - Mini Program Gateway
+# Tencent Cloud - Mini Program Gateway / Live / VOD
 DOMAIN-SUFFIX,wxgateway.com
+DOMAIN-SUFFIX,tlivesdk.com
+DOMAIN-SUFFIX,vod-qcloud.com
 
 # Bank
 DOMAIN-SUFFIX,cmpassport.com
@@ -53,3 +58,20 @@ DOMAIN-SUFFIX,wcdn.date
 # Qingci Games
 DOMAIN-SUFFIX,qcplay.com
 DOMAIN-SUFFIX,qingcigame.com
+
+# Domestic PCDN / Live P2P SDK
+DOMAIN-SUFFIX,comfylink.com
+DOMAIN-SUFFIX,qiezibenpao.com
+DOMAIN-SUFFIX,xinqiucc.com
+DOMAIN-SUFFIX,tianwenca.com
+
+# TapTap / XD
+DOMAIN-SUFFIX,taptapdada.com
+DOMAIN-SUFFIX,tapsvc.com
+DOMAIN-SUFFIX,spark.xd.com
+
+# Domestic SDK / CDN
+DOMAIN-SUFFIX,zztfly.com
+DOMAIN-SUFFIX,getui.net
+DOMAIN-SUFFIX,alyasset.com
+DOMAIN-SUFFIX,gxcould.com
