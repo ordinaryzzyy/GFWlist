@@ -1,20 +1,20 @@
 # NAME: rejectdroplist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-12-09
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 14
+# UPDATED: 2026-12-10
+# DOMAIN: 0
+# DOMAIN-SUFFIX: 16
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 15
+# TOTAL: 16
 
 # Umeng
 DOMAIN-SUFFIX,umeng.com
 DOMAIN-SUFFIX,umengcloud.com
 
 # ByteDance - Pangolin / Volcengine APM
-DOMAIN,api-access.pangolin-sdk-toutiao1.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
 DOMAIN-SUFFIX,apmplus.volces.com
 
 # Xiaohongshu
@@ -39,3 +39,6 @@ DOMAIN-SUFFIX,tianwenca.com
 # MobTech / Getui SDK
 DOMAIN-SUFFIX,zztfly.com
 DOMAIN-SUFFIX,getui.net
+
+# Kuaishou Ads
+DOMAIN-SUFFIX,adkwai.com
