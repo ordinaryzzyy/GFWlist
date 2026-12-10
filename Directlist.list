@@ -1,13 +1,13 @@
 # NAME: directlist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-12-09
+# UPDATED: 2026-12-10
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 30
+# DOMAIN-SUFFIX: 36
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 30
+# TOTAL: 36
 
 # UNKNOWN
 DOMAIN-SUFFIX,kaogujia.com
@@ -39,14 +39,18 @@ DOMAIN-SUFFIX,vegslb.com
 DOMAIN-SUFFIX,bdcgslb.com
 DOMAIN-SUFFIX,volcimagex.net
 DOMAIN-SUFFIX,ecombdimg.com
+# 字节跳动火山引擎图片 CDN（p9-sign.huoshanimg.com，避免落入 FINAL 走代理）
+DOMAIN-SUFFIX,huoshanimg.com
 
 # DiDi
 DOMAIN-SUFFIX,kuaidadi.com
 
-# Tencent Cloud - Mini Program Gateway / Live / VOD
+# Tencent Cloud - Mini Program Gateway / Live / VOD / IM
 DOMAIN-SUFFIX,wxgateway.com
 DOMAIN-SUFFIX,tlivesdk.com
 DOMAIN-SUFFIX,vod-qcloud.com
+# 腾讯云 IM 短连接网关（覆盖 Global.list 误判走代理的国内 App 即时通讯连接）
+DOMAIN-SUFFIX,shortconn.im.qcloud.com
 
 # Bank
 DOMAIN-SUFFIX,cmpassport.com
@@ -66,3 +70,13 @@ DOMAIN-SUFFIX,spark.xd.com
 # Domestic CDN
 DOMAIN-SUFFIX,alyasset.com
 DOMAIN-SUFFIX,gxcould.com
+
+# Domestic Services / CDN / SDK
+# 兑吧/优兑国内活动页与积分商城 CDN（csopmweb-cdn/spm.iyoudui.com，银行/运营商 App 内嵌，避免落入 FINAL）
+DOMAIN-SUFFIX,iyoudui.com
+# 新华社客户端新媒体服务（h.xinhuaxmt.com，避免落入 FINAL）
+DOMAIN-SUFFIX,xinhuaxmt.com
+# 中国移动和家亲物联网/家庭宽带 App 业务域（base.hjq.komect.com，避免落入 FINAL）
+DOMAIN-SUFFIX,komect.com
+# 美摄国内视频编辑 SDK 接口（api.meishesdk.com，避免落入 FINAL）
+DOMAIN-SUFFIX,meishesdk.com

@@ -1,13 +1,13 @@
 # NAME: rejectlist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-12-09
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 2
+# UPDATED: 2026-12-10
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 7
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 3
+# TOTAL: 9
 
 # Analytics
 DOMAIN-SUFFIX,app-analytics-services.com
@@ -17,3 +17,20 @@ DOMAIN,log-h5.cmpassport.com
 
 # TapTap / XD - Telemetry
 DOMAIN-SUFFIX,tapsvc.com
+
+# ByteDance - Ad Assets（原红果短剧模块补漏，AdRules 未收录的字节广告素材域名）
+DOMAIN,p3-ad-sign.byteimg.com
+
+# Xiaohongshu - Telemetry / Crash（小红书模块移除后补漏，AdRules 未收录的纯上报/埋点域）
+# 小红书 App 崩溃日志上报
+DOMAIN-SUFFIX,crash.xiaohongshu.com
+# 小红书备用数据埋点上报
+DOMAIN-SUFFIX,t3.xiaohongshu.com
+
+# Domestic Ad SDKs（原墨鱼去开屏模块补漏，AdRules 未收录的小众开屏广告与日志 SDK）
+# 神思/第三方开屏广告联盟 SDK
+DOMAIN-SUFFIX,shenshiads.com
+# 第三方移动应用开屏广告 SDK
+DOMAIN-SUFFIX,innoads.cn
+# 掌通家园等 App 广告日志上报接口
+DOMAIN-SUFFIX,adlog-ztjy.szy.cn

@@ -2,12 +2,12 @@
 # AUTHOR: ordinaryzzyy
 # UPDATED: 2026-12-10
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 16
+# DOMAIN-SUFFIX: 33
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 16
+# TOTAL: 33
 
 # Umeng
 DOMAIN-SUFFIX,umeng.com
@@ -15,10 +15,28 @@ DOMAIN-SUFFIX,umengcloud.com
 
 # ByteDance - Pangolin / Volcengine APM
 DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
+# 穿山甲广告联盟变体域（停用红果模块后由本列表统一静默丢弃，避免 AdRules 普通 REJECT 触发高频重试）
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao2.com
 DOMAIN-SUFFIX,apmplus.volces.com
 
+# ByteDance - Telemetry / Logs（字节系高频日志与埋点，从 AdRules 普通 REJECT 升格为 REJECT-DROP 降噪省电）
+# 字节跳动数据采集/日志上报（单小时数百次重连）
+DOMAIN-SUFFIX,dig.bdurl.net
+# 抖音客户端杂项日志上报
+DOMAIN-SUFFIX,log0-misc-hl.amemv.com
+# 字节跳动性能与异常监控上报
+DOMAIN-SUFFIX,mon.zijieapi.com
+# 火山引擎 AppLog 行为统计上报（toblog/tobapplog）
+DOMAIN-SUFFIX,volceapplog.com
+
 # Xiaohongshu
+# 小红书数据埋点主域
 DOMAIN-SUFFIX,t2.xiaohongshu.com
+# 小红书原生 APM 性能监控与日志上报（已在 AdRules，升格 REJECT-DROP 抑制高频重试）
+DOMAIN-SUFFIX,apm-native.xiaohongshu.com
+DOMAIN-SUFFIX,lng.xiaohongshu.com
 
 # Bilibili
 DOMAIN-SUFFIX,dataflow.biliapi.com
@@ -35,6 +53,12 @@ DOMAIN-SUFFIX,comfylink.com
 DOMAIN-SUFFIX,qiezibenpao.com
 DOMAIN-SUFFIX,xinqiucc.com
 DOMAIN-SUFFIX,tianwenca.com
+# 国内视频/直播 PCDN 边缘节点（高端口随机子域，原落入 FINAL 易偷跑代理流量，静默丢弃）
+DOMAIN-SUFFIX,wmzfylgdsz.com
+DOMAIN-SUFFIX,norglo.com
+DOMAIN-SUFFIX,qrstuvwxyzab.com
+# 国内 PCDN/第三方 SDK 高频重连域（AdRules 普通 REJECT 触发百次级重试，升格 REJECT-DROP）
+DOMAIN-SUFFIX,pkoplink.com
 
 # MobTech / Getui SDK
 DOMAIN-SUFFIX,zztfly.com
@@ -42,3 +66,15 @@ DOMAIN-SUFFIX,getui.net
 
 # Kuaishou Ads
 DOMAIN-SUFFIX,adkwai.com
+# 快手联盟广告 SDK（单小时 600+ 次高频重连，升格 REJECT-DROP 强制退避）
+DOMAIN-SUFFIX,open.kwaizt.com
+
+# Tencent GDT Ads
+# 腾讯广点通广告 SDK（单小时 200+ 次高频重连，升格 REJECT-DROP 降噪）
+DOMAIN-SUFFIX,sdk.e.qq.com
+
+# Alibaba / China Mobile Telemetry
+# 阿里实人/风控设备指纹 SDK（umdc 落入 FINAL 且 mum 高频重连，统一静默丢弃）
+DOMAIN-SUFFIX,alibabachengdun.com
+# 中国移动中移互联网 APM 性能埋点（dc.cmicapm.com:7080，原落入 FINAL）
+DOMAIN-SUFFIX,cmicapm.com
