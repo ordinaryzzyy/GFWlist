@@ -2,12 +2,12 @@
 # AUTHOR: ordinaryzzyy
 # UPDATED: 2026-12-10
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 33
+# DOMAIN-SUFFIX: 36
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 33
+# TOTAL: 36
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -77,12 +77,16 @@ DOMAIN-SUFFIX,pkoplink.com
 DOMAIN-SUFFIX,zztfly.com
 # 个推推送与 OneID 跨应用设备唯一标识追踪域（c-gtc/oneid.getui.net，iOS 通知走 APNs 无需保留，静默丢弃）
 DOMAIN-SUFFIX,getui.net
+# 个推 SDK 推送/设备上报（sdk-open-phone.getui.com 高频重连）
+DOMAIN-SUFFIX,sdk-open-phone.getui.com
 
 # Kuaishou Ads
 # 快手联盟/磁力引擎移动广告 SDK 主域（静默丢弃防高频重试）
 DOMAIN-SUFFIX,adkwai.com
 # 快手联盟广告 SDK（单小时 600+ 次高频重连，升格 REJECT-DROP 强制退避）
 DOMAIN-SUFFIX,open.kwaizt.com
+# 快手联盟广告 SDK 兄弟域（与 open.kwaizt.com 配套静默丢弃）
+DOMAIN-SUFFIX,open.kuaishouzt.com
 
 # Tencent GDT Ads
 # 腾讯广点通广告 SDK（单小时 200+ 次高频重连，升格 REJECT-DROP 降噪）
@@ -91,5 +95,7 @@ DOMAIN-SUFFIX,sdk.e.qq.com
 # Alibaba / China Mobile Telemetry
 # 阿里实人/风控设备指纹 SDK（umdc 落入 FINAL 且 mum 高频重连，统一静默丢弃）
 DOMAIN-SUFFIX,alibabachengdun.com
+# 阿里风控设备指纹 .net 兄弟域（mum.alibabachengdun.net 高频重连）
+DOMAIN-SUFFIX,alibabachengdun.net
 # 中国移动中移互联网 APM 性能埋点（dc.cmicapm.com:7080，原落入 FINAL）
 DOMAIN-SUFFIX,cmicapm.com
