@@ -1,6 +1,6 @@
 # NAME: gfwlist
 # AUTHOR: forpersonal
-# UPDATED: 2026-11-10
+# UPDATED: 2026-12-10
 # DOMAIN: 0
 # DOMAIN-SUFFIX: 14
 # DOMAIN-KEYWORD: 0
@@ -8,39 +8,54 @@
 # IP-CIDR6: 0
 # IP-ASN: 0
 # TOTAL: 14
+# 历史停用规则保留（按需恢复）：
 # DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
 # IP-ASN,132203,no-resolve
 
 # Tech blog
+# 个人技术博客（网络/Android/VPS 运维教程，国内直连不稳走代理）
 DOMAIN-SUFFIX,arloor.com
 
 # Media / video resources
+# BT 之家/电影资源分享论坛（国内屏蔽，需走代理访问）
 DOMAIN-SUFFIX,1lou.info
+# 爱你短剧等海外影视资源站（需走代理访问）
 DOMAIN-SUFFIX,ainidj.com
 
 # Mobile carrier
+# 美国 Ultra Mobile 运营商官网与管理后台（国内直连易风控/超时，走代理）
 DOMAIN-SUFFIX,ultramobile.com
 
 # Developer services / RSS API
+# 开发者个人服务/RSS 接口域（海外托管，需走代理访问）
 DOMAIN-SUFFIX,19940731.xyz
 
 # Translation tools
+# 沉浸式翻译官网及云端同步/插件服务（避免国内直连限速或断连，走代理）
 DOMAIN-SUFFIX,immersivetranslate.com
 
-# Unknown / inactive site
+# Games
+# DRL 无人机竞速模拟器联机与游戏后端（国内直连联机不稳，走代理）
 DOMAIN-SUFFIX,drlgame.com
 
-# Emoji domain (🌎) / unknown service
+# Emoji domain (🌎) / Personal service
+# eu.org 免费域名（🌎 Emoji 域名，海外个人服务走代理）
 DOMAIN-SUFFIX,xn--ug8h.eu.org
 
 # HP printer
+# 惠普官网及驱动/账户服务（国内直连缓慢，走代理加速）
 DOMAIN-SUFFIX,hp.com
+# 惠普 ePrint 云打印服务（国内直连易超时，走代理）
 DOMAIN-SUFFIX,hpeprint.com
 
 # Picture
+# 海外漫画/社区图床域名（img4/img5.qy0.ru，国内直连加载失败走代理）
 DOMAIN-SUFFIX,qy0.ru
 
 # Meta AI
+# Meta AI 网页端与接口主域（需走代理访问）
 DOMAIN-SUFFIX,meta.ai
+# Meta 主站与账号登录认证域（Meta AI 及生态服务依赖，走代理）
 DOMAIN-SUFFIX,meta.com
+# Meta / Facebook 静态资源与媒体 CDN（Meta AI 页面与图片加载依赖，走代理）
 DOMAIN-SUFFIX,fbcdn.net

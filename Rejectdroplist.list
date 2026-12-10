@@ -9,16 +9,20 @@
 # IP-ASN: 0
 # TOTAL: 33
 
-# Umeng
+# Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
+# 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
 DOMAIN-SUFFIX,umeng.com
+# 友盟云端配置与行为数据上报域（高频重试静默丢弃）
 DOMAIN-SUFFIX,umengcloud.com
 
-# ByteDance - Pangolin / Volcengine APM
+# ByteDance - Pangolin / Volcengine APM（穿山甲广告联盟与火山性能监控，静默丢弃抑制重试）
+# 穿山甲广告联盟主接口域（api-access.pangolin-sdk-toutiao1.com，已升级后缀全覆盖，避免高频重试）
 DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
 # 穿山甲广告联盟变体域（停用红果模块后由本列表统一静默丢弃，避免 AdRules 普通 REJECT 触发高频重试）
 DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao2.com
+# 火山引擎 APMPlus 性能与异常监控上报域（高频重连静默丢弃）
 DOMAIN-SUFFIX,apmplus.volces.com
 
 # ByteDance - Telemetry / Logs（字节系高频日志与埋点，从 AdRules 普通 REJECT 升格为 REJECT-DROP 降噪省电）
@@ -31,7 +35,7 @@ DOMAIN-SUFFIX,mon.zijieapi.com
 # 火山引擎 AppLog 行为统计上报（toblog/tobapplog）
 DOMAIN-SUFFIX,volceapplog.com
 
-# Xiaohongshu
+# Xiaohongshu（小红书埋点与性能监控）
 # 小红书数据埋点主域
 DOMAIN-SUFFIX,t2.xiaohongshu.com
 # 小红书原生 APM 性能监控与日志上报（已在 AdRules，升格 REJECT-DROP 抑制高频重试）
@@ -39,19 +43,27 @@ DOMAIN-SUFFIX,apm-native.xiaohongshu.com
 DOMAIN-SUFFIX,lng.xiaohongshu.com
 
 # Bilibili
+# 哔哩哔哩客户端数据流与埋点上报域（普通 REJECT 触发高频重试，升格 REJECT-DROP）
 DOMAIN-SUFFIX,dataflow.biliapi.com
 
 # Zhihu
+# 知乎网页端分析与埋点统计域（静默丢弃防重试）
 DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com
+# 知乎客户端广告与推荐追踪域（静默丢弃防重试）
 DOMAIN-SUFFIX,sugar.zhihu.com
 
 # ZXID / Mobile Service
+# 卓信 ID 设备指纹与跨应用追踪 SDK（zxid-m.mobileservice.cn，高频重试静默丢弃）
 DOMAIN-SUFFIX,mobileservice.cn
 
-# Domestic PCDN / Live P2P SDK
+# Domestic PCDN / Live P2P SDK（第三方 PCDN 节点与 SDK，防偷跑上行带宽、代理流量及卡顿）
+# 小红书等视频 App 内嵌第三方 PCDN 分发域（sd-gl.comfylink.com:80，与网心云同段移动边缘节点，静默丢弃回退正规 CDN）
 DOMAIN-SUFFIX,comfylink.com
+# 江西节点技术服务/迅雷网心云「节点之家」PCDN 调度域（cf-gl.qiezibenpao.com:80，防偷跑上行与卡顿）
 DOMAIN-SUFFIX,qiezibenpao.com
+# 星球云边缘计算 PCDN 分发域（sd-gl.xinqiucc.com:80，小红书视频触发，静默丢弃回退正规 CDN）
 DOMAIN-SUFFIX,xinqiucc.com
+# 江西节点技术服务/迅雷网心云 PCDN SDK 策略与遥测上报域（sdkgen.data.tianwenca.com:80，静默丢弃）
 DOMAIN-SUFFIX,tianwenca.com
 # 国内视频/直播 PCDN 边缘节点（高端口随机子域，原落入 FINAL 易偷跑代理流量，静默丢弃）
 DOMAIN-SUFFIX,wmzfylgdsz.com
@@ -60,11 +72,14 @@ DOMAIN-SUFFIX,qrstuvwxyzab.com
 # 国内 PCDN/第三方 SDK 高频重连域（AdRules 普通 REJECT 触发百次级重试，升格 REJECT-DROP）
 DOMAIN-SUFFIX,pkoplink.com
 
-# MobTech / Getui SDK
+# MobTech / Getui SDK（高危跨应用设备指纹与数据画像 SDK）
+# 掌淘科技 MobTech SDK 配置下发与设备信息采集域（cfgc/upc/devc.zztfly.com，单日志近千次高频请求，静默丢弃）
 DOMAIN-SUFFIX,zztfly.com
+# 个推推送与 OneID 跨应用设备唯一标识追踪域（c-gtc/oneid.getui.net，iOS 通知走 APNs 无需保留，静默丢弃）
 DOMAIN-SUFFIX,getui.net
 
 # Kuaishou Ads
+# 快手联盟/磁力引擎移动广告 SDK 主域（静默丢弃防高频重试）
 DOMAIN-SUFFIX,adkwai.com
 # 快手联盟广告 SDK（单小时 600+ 次高频重连，升格 REJECT-DROP 强制退避）
 DOMAIN-SUFFIX,open.kwaizt.com

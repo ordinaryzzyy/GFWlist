@@ -10,15 +10,19 @@
 # TOTAL: 9
 
 # Analytics
+# Google Firebase App Analytics 移动端统计与遥测上报域（防应用行为追踪）
 DOMAIN-SUFFIX,app-analytics-services.com
 
 # China Mobile Passport - Telemetry
+# 中国移动统一认证 H5 行为日志上报（精准拦截遥测，同时保留 Directlist 中 cmpassport.com 一键登录功能）
 DOMAIN,log-h5.cmpassport.com
 
 # TapTap / XD - Telemetry
+# 心动网络/TapTap 服务遥测域（日志仅见 sentry.tapsvc.com 崩溃与设备状态上报，直接拦截）
 DOMAIN-SUFFIX,tapsvc.com
 
 # ByteDance - Ad Assets（原红果短剧模块补漏，AdRules 未收录的字节广告素材域名）
+# 字节跳动穿山甲/红果广告图片素材静态域
 DOMAIN,p3-ad-sign.byteimg.com
 
 # Xiaohongshu - Telemetry / Crash（小红书模块移除后补漏，AdRules 未收录的纯上报/埋点域）

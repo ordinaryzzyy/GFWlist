@@ -9,66 +9,96 @@
 # IP-ASN: 0
 # TOTAL: 36
 
-# UNKNOWN
+# UNKNOWN（归属待进一步确认或历史保留的国内小众域）
+# 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
 DOMAIN-SUFFIX,kaogujia.com
+# 墨博云舟商业智能/商场小程序 SCRM 服务（实体商圈 O2O，避免走代理）
 DOMAIN-SUFFIX,mobcb.com
+# 历史保留的国内业务/中转子域（归属待进一步核实）
 DOMAIN-SUFFIX,hn.cqfanzai.com
-DOMAIN-SUFFIX,eydpic.com
+# 个人技术/随身 Wi-Fi 相关小众站点（历史保留，避免走代理）
 DOMAIN-SUFFIX,chenjiariji.top
 
 # SIM Plus
+# 深圳位知科技 SIMPlus 硬件伴侣及云通讯服务（避免走代理影响连网）
 DOMAIN-SUFFIX,unknowntec.com
 
-# SGCC
+# SGCC（国家电网及旗下业务）
+# 国家电网官网及网上国网相关服务（避免走代理）
 DOMAIN-SUFFIX,sgcc.com
+# 英大泰和财产保险官网及电子保单服务（国家电网旗下，避免走代理）
+DOMAIN-SUFFIX,eydpic.com
 
-# NIO
+# NIO（蔚来汽车）
+# 蔚来 App 与车控核心接口（icar/app/matrix-api.nio.com，避免走代理）
 DOMAIN-SUFFIX,nio.com
+# 蔚来汽车扩展云资源与对象存储域（as-ado-public-*.nioext.com，避免落入 FINAL）
 DOMAIN-SUFFIX,nioext.com
 
-# fnOS
+# fnOS（飞牛 NAS）
+# 飞牛 fnOS 系统更新、应用中心与动态解析服务（dns/apiv2-liveupdate.fnnas.com，避免走代理）
 DOMAIN-SUFFIX,fnnas.com
 
 # ByteDance - Qishui Music
+# 字节跳动汽水音乐 App 核心 API（api3/api5-*.qishui.com，避免落入 FINAL）
 DOMAIN-SUFFIX,qishui.com
 
 # ByteDance - CDN / Volcengine GSLB / RTC
+# 字节跳动静态资源与前端脚本 CDN（lf-leads-fe-scm.bytecdn.com，避免落入 FINAL）
 DOMAIN-SUFFIX,bytecdn.com
+# 字节跳动/抖音底层融合 CDN 与边缘调度服务（vc-brain/vc-mirror.ndcpp.com，避免走代理）
 DOMAIN-SUFFIX,ndcpp.com
+# 火山引擎全球负载均衡 GSLB 调度域（随机哈希子域，避免落入 FINAL）
 DOMAIN-SUFFIX,vegslb.com
+# 字节跳动全球负载均衡 GSLB 调度域（随机哈希子域，避免落入 FINAL）
 DOMAIN-SUFFIX,bdcgslb.com
+# 火山引擎 ImageX 图片处理与配置下发域（imagex-settings.volcimagex.net，避免落入 FINAL）
 DOMAIN-SUFFIX,volcimagex.net
+# 抖音电商商品图片 CDN（p26/p3-item.ecombdimg.com，避免落入 FINAL）
 DOMAIN-SUFFIX,ecombdimg.com
 # 字节跳动火山引擎图片 CDN（p9-sign.huoshanimg.com，避免落入 FINAL 走代理）
 DOMAIN-SUFFIX,huoshanimg.com
 
 # DiDi
+# 滴滴出行历史业务与调度域名（避免走代理）
 DOMAIN-SUFFIX,kuaidadi.com
 
 # Tencent Cloud - Mini Program Gateway / Live / VOD / IM
+# 腾讯云微信小程序与云开发网关（避免落入 FINAL）
 DOMAIN-SUFFIX,wxgateway.com
+# 腾讯云移动直播 MLVB SDK 调度域（*.mlvbdc.tlivesdk.com，保障国内直播播放）
 DOMAIN-SUFFIX,tlivesdk.com
+# 腾讯云点播 VOD 视频分发域（*.vod-qcloud.com，避免落入 FINAL 消耗代理流量）
 DOMAIN-SUFFIX,vod-qcloud.com
 # 腾讯云 IM 短连接网关（覆盖 Global.list 误判走代理的国内 App 即时通讯连接）
 DOMAIN-SUFFIX,shortconn.im.qcloud.com
 
-# Bank
+# Bank / Carrier Auth
+# 中国移动统一认证本机号码一键登录网关（verify/onekey1.cmpassport.com，银行等国内 App 登录依赖；log-h5 已在 Rejectlist 单独拦截）
 DOMAIN-SUFFIX,cmpassport.com
 
-# Download
+# Download（国内第三方下载与分流源）
+# 第三方文件下载源域（历史直连规则，避免大文件下载消耗代理流量）
 DOMAIN-SUFFIX,wn01.download
+# 第三方资源分发 CDN 域（历史直连规则，避免大流量走代理）
 DOMAIN-SUFFIX,wcdn.date
 
-# Qingci Games
+# Qingci Games（青瓷游戏）
+# 青瓷游戏官网及游戏资源下载域（download4.qcplay.com，避免落入 FINAL）
 DOMAIN-SUFFIX,qcplay.com
+# 青瓷游戏账号与支付业务域（pay.qingcigame.com，避免落入 FINAL）
 DOMAIN-SUFFIX,qingcigame.com
 
-# TapTap / XD
+# TapTap / XD（心动网络）
+# TapTap 客户端核心 API 与服务域（api/pub/ipv4.taptapdada.com，避免落入 FINAL）
 DOMAIN-SUFFIX,taptapdada.com
+# 心动网络/TapTap 游戏资源与安装包分发域（package-pd/tapcode-sce.spark.xd.com，避免落入 FINAL）
 DOMAIN-SUFFIX,spark.xd.com
 
 # Domestic CDN
+# 阿里云官方前端静态资源与控制台组件域（cws/website.alyasset.com，避免落入 FINAL）
 DOMAIN-SUFFIX,alyasset.com
+# 抖音冷视频关联的国内边缘下载节点（dl04.gxcould.com，避免大视频流落入 FINAL）
 DOMAIN-SUFFIX,gxcould.com
 
 # Domestic Services / CDN / SDK
