@@ -1,13 +1,13 @@
 # NAME: rejectdroplist
 # AUTHOR: ordinaryzzyy
 # UPDATED: 2026-12-12
-# DOMAIN: 5
-# DOMAIN-SUFFIX: 82
+# DOMAIN: 6
+# DOMAIN-SUFFIX: 88
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 87
+# TOTAL: 94
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -37,6 +37,8 @@ DOMAIN-SUFFIX,volceapplog.com
 # 字节广告素材与风控 SDK（176 次高频重试，p3-ad-sign 从 Rejectlist 迁移）
 DOMAIN,p3-ad-sign.byteimg.com
 DOMAIN-SUFFIX,mssdk.bytedance.com
+# 字节广告素材域（38 次高频重试，与 p3-ad-sign.byteimg.com 配套静默丢弃）
+DOMAIN,p9-ad-sign.byteimg.com
 
 # Xiaohongshu（小红书埋点与性能监控）
 # 小红书数据埋点主域
@@ -81,6 +83,12 @@ DOMAIN-SUFFIX,kuiniuca.com
 DOMAIN-SUFFIX,sjxydc.com
 # 字节跳动/抖音底层边缘云与 PCDN 调度服务（vc-brain/vc-mirror.ndcpp.com，从 Directlist 迁移静默丢弃）
 DOMAIN-SUFFIX,ndcpp.com
+# 国内电信/视频 PCDN 边缘节点（12 位随机乱码子域，如 jehbdghbihvd.ctlcdn.net，11 次落入 FINAL 偷跑代理流量）
+DOMAIN-SUFFIX,ctlcdn.net
+# 字节系 9681 端口 PCDN/推送马甲域（notify-svc-main-r3.whinbrook.com:9681，与 ndcpp.com 同端口，6 次落入 FINAL）
+DOMAIN-SUFFIX,whinbrook.com
+# 国内视频 PCDN 边缘调度节点（pchyd-vd2-p.lcftech.com，3 次落入 FINAL）
+DOMAIN-SUFFIX,lcftech.com
 
 # Community PCDN / P2P-STUN Blocklist（2026 社区活跃 PCDN 规则库精选补漏，已去重 Cats-Team AdRules 并剔除误杀，与上方本人自抓 PCDN 区分）
 # --- Tier 1：第三方纯 PCDN / 边缘云独立主域 ---
@@ -181,6 +189,11 @@ DOMAIN-SUFFIX,alibabachengdun.com
 DOMAIN-SUFFIX,alibabachengdun.net
 # 淘宝设备指纹/风控标识（135 次高频重试）
 DOMAIN-SUFFIX,audid-api.taobao.com
+# 淘宝/阿里系 UT 行为埋点与数据采集（adashx 130 次 + h-adashx 33 次高频重试，升格静默丢弃）
+DOMAIN-SUFFIX,adashx.m.taobao.com
+DOMAIN-SUFFIX,h-adashx.ut.taobao.com
+# 支付宝客户端日志上报网关（60 次高频重试，升格静默丢弃）
+DOMAIN-SUFFIX,loggw-ex.alipay.com
 # 中国移动中移互联网 APM 性能埋点（dc.cmicapm.com:7080，原落入 FINAL）
 DOMAIN-SUFFIX,cmicapm.com
 

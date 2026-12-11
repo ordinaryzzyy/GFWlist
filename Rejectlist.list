@@ -1,13 +1,13 @@
 # NAME: rejectlist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-12
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 8
+# DOMAIN-SUFFIX: 9
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 9
+# TOTAL: 10
 
 # Analytics
 # Google Firebase App Analytics 移动端统计与遥测上报域（防应用行为追踪）
@@ -36,3 +36,7 @@ DOMAIN-SUFFIX,innoads.cn
 DOMAIN-SUFFIX,adlog-ztjy.szy.cn
 # 第三方程序化广告竞价平台（原落入 FINAL 走代理）
 DOMAIN-SUFFIX,ssp.1rtb.com
+
+# ByteDance - Ads
+# 字节跳动巨量引擎广告线索与营销追踪域（原落入 FINAL 走代理）
+DOMAIN-SUFFIX,clue.oceanengine.com
