@@ -2,12 +2,12 @@
 # AUTHOR: ordinaryzzyy
 # UPDATED: 2026-12-11
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 38
+# DOMAIN-SUFFIX: 37
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 38
+# TOTAL: 37
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -46,8 +46,6 @@ DOMAIN-SUFFIX,qishui.com
 # ByteDance - CDN / Volcengine GSLB / RTC
 # 字节跳动静态资源与前端脚本 CDN（lf-leads-fe-scm.bytecdn.com，避免落入 FINAL）
 DOMAIN-SUFFIX,bytecdn.com
-# 字节跳动/抖音底层融合 CDN 与边缘调度服务（vc-brain/vc-mirror.ndcpp.com，避免走代理）
-DOMAIN-SUFFIX,ndcpp.com
 # 火山引擎全球负载均衡 GSLB 调度域（随机哈希子域，避免落入 FINAL）
 DOMAIN-SUFFIX,vegslb.com
 # 字节跳动全球负载均衡 GSLB 调度域（随机哈希子域，避免落入 FINAL）
