@@ -1,13 +1,13 @@
 # NAME: rejectdroplist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-12-10
-# DOMAIN: 0
-# DOMAIN-SUFFIX: 36
+# UPDATED: 2026-12-11
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 47
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 36
+# TOTAL: 48
 
 # Umeng（友盟统计与推送，普通 REJECT 易引发高频重试风暴，升格 REJECT-DROP）
 # 友盟统计与日志上报主域（cnlogs/utoken/resolve.umeng.com，高频重试静默丢弃）
@@ -34,6 +34,9 @@ DOMAIN-SUFFIX,log0-misc-hl.amemv.com
 DOMAIN-SUFFIX,mon.zijieapi.com
 # 火山引擎 AppLog 行为统计上报（toblog/tobapplog）
 DOMAIN-SUFFIX,volceapplog.com
+# 字节广告素材与风控 SDK（176 次高频重试，p3-ad-sign 从 Rejectlist 迁移）
+DOMAIN,p3-ad-sign.byteimg.com
+DOMAIN-SUFFIX,mssdk.bytedance.com
 
 # Xiaohongshu（小红书埋点与性能监控）
 # 小红书数据埋点主域
@@ -41,6 +44,8 @@ DOMAIN-SUFFIX,t2.xiaohongshu.com
 # 小红书原生 APM 性能监控与日志上报（已在 AdRules，升格 REJECT-DROP 抑制高频重试）
 DOMAIN-SUFFIX,apm-native.xiaohongshu.com
 DOMAIN-SUFFIX,lng.xiaohongshu.com
+# 小红书前端 APM 监控（64 次高频重试，与 apm-native 配套）
+DOMAIN-SUFFIX,apm-fe.xiaohongshu.com
 
 # Bilibili
 # 哔哩哔哩客户端数据流与埋点上报域（普通 REJECT 触发高频重试，升格 REJECT-DROP）
@@ -71,6 +76,9 @@ DOMAIN-SUFFIX,norglo.com
 DOMAIN-SUFFIX,qrstuvwxyzab.com
 # 国内 PCDN/第三方 SDK 高频重连域（AdRules 普通 REJECT 触发百次级重试，升格 REJECT-DROP）
 DOMAIN-SUFFIX,pkoplink.com
+# 国内 PCDN 节点（kuiniuca 67 次重试 + sjxydc 落入 FINAL）
+DOMAIN-SUFFIX,kuiniuca.com
+DOMAIN-SUFFIX,sjxydc.com
 
 # MobTech / Getui SDK（高危跨应用设备指纹与数据画像 SDK）
 # 掌淘科技 MobTech SDK 配置下发与设备信息采集域（cfgc/upc/devc.zztfly.com，单日志近千次高频请求，静默丢弃）
@@ -88,14 +96,29 @@ DOMAIN-SUFFIX,open.kwaizt.com
 # 快手联盟广告 SDK 兄弟域（与 open.kwaizt.com 配套静默丢弃）
 DOMAIN-SUFFIX,open.kuaishouzt.com
 
-# Tencent GDT Ads
+# Tencent - Ads / Telemetry（腾讯广点通广告与 Bugly/RMonitor 监控）
 # 腾讯广点通广告 SDK（单小时 200+ 次高频重连，升格 REJECT-DROP 降噪）
 DOMAIN-SUFFIX,sdk.e.qq.com
+# 腾讯广点通广告接口（108 次高频重试）
+DOMAIN-SUFFIX,mi.gdt.qq.com
+# 腾讯 Bugly/RMonitor 崩溃与性能监控（210 次高频重试）
+DOMAIN-SUFFIX,rmonitor.qq.com
+DOMAIN-SUFFIX,bugly.qq.com
 
 # Alibaba / China Mobile Telemetry
 # 阿里实人/风控设备指纹 SDK（umdc 落入 FINAL 且 mum 高频重连，统一静默丢弃）
 DOMAIN-SUFFIX,alibabachengdun.com
 # 阿里风控设备指纹 .net 兄弟域（mum.alibabachengdun.net 高频重连）
 DOMAIN-SUFFIX,alibabachengdun.net
+# 淘宝设备指纹/风控标识（135 次高频重试）
+DOMAIN-SUFFIX,audid-api.taobao.com
 # 中国移动中移互联网 APM 性能埋点（dc.cmicapm.com:7080，原落入 FINAL）
 DOMAIN-SUFFIX,cmicapm.com
+
+# Game Ads / Telemetry（游戏聚合广告与统计日志，高频重试风暴升格 REJECT-DROP）
+# 青瓷游戏阿里云 SLS 日志上报（2 小时狂试 1,202 次，从 AdRules 普通 REJECT 升格）
+DOMAIN-SUFFIX,qcplatform-app.cn-hangzhou.log.aliyuncs.com
+# TopOn 聚合广告 SDK（da/tk.anythinktech.com 合计 1,248 次高频重试，升格静默丢弃）
+DOMAIN-SUFFIX,anythinktech.com
+# 心动/TapDB 游戏数据统计（448 次高频重试，升格静默丢弃）
+DOMAIN-SUFFIX,tapdb.net

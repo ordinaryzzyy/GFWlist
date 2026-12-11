@@ -1,13 +1,13 @@
 # NAME: rejectlist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-12-10
-# DOMAIN: 2
+# UPDATED: 2026-12-11
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 8
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 10
+# TOTAL: 9
 
 # Analytics
 # Google Firebase App Analytics 移动端统计与遥测上报域（防应用行为追踪）
@@ -20,10 +20,6 @@ DOMAIN,log-h5.cmpassport.com
 # TapTap / XD - Telemetry
 # 心动网络/TapTap 服务遥测域（日志仅见 sentry.tapsvc.com 崩溃与设备状态上报，直接拦截）
 DOMAIN-SUFFIX,tapsvc.com
-
-# ByteDance - Ad Assets（原红果短剧模块补漏，AdRules 未收录的字节广告素材域名）
-# 字节跳动穿山甲/红果广告图片素材静态域
-DOMAIN,p3-ad-sign.byteimg.com
 
 # Xiaohongshu - Telemetry / Crash（小红书模块移除后补漏，AdRules 未收录的纯上报/埋点域）
 # 小红书 App 崩溃日志上报

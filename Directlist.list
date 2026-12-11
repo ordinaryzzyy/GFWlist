@@ -1,13 +1,13 @@
 # NAME: directlist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-12-10
+# UPDATED: 2026-12-11
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 36
+# DOMAIN-SUFFIX: 38
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 36
+# TOTAL: 38
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -58,6 +58,8 @@ DOMAIN-SUFFIX,volcimagex.net
 DOMAIN-SUFFIX,ecombdimg.com
 # 字节跳动火山引擎图片 CDN（p9-sign.huoshanimg.com，避免落入 FINAL 走代理）
 DOMAIN-SUFFIX,huoshanimg.com
+# 字节跳动开发者/素材图片 CDN（p3-developer.bytemaimg.com，避免落入 FINAL）
+DOMAIN-SUFFIX,bytemaimg.com
 
 # DiDi
 # 滴滴出行历史业务与调度域名（避免走代理）
@@ -110,3 +112,5 @@ DOMAIN-SUFFIX,xinhuaxmt.com
 DOMAIN-SUFFIX,komect.com
 # 美摄国内视频编辑 SDK 接口（api.meishesdk.com，避免落入 FINAL）
 DOMAIN-SUFFIX,meishesdk.com
+# 华数 TV 国内接口（api.xsj.wasu.tv，避免落入 FINAL）
+DOMAIN-SUFFIX,wasu.tv
