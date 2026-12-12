@@ -1,13 +1,13 @@
 # NAME: directlist
 # AUTHOR: ordinaryzzyy
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-12
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 37
+# DOMAIN-SUFFIX: 42
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-ASN: 0
-# TOTAL: 37
+# TOTAL: 42
 
 # UNKNOWN（归属待进一步确认或历史保留的国内小众域）
 # 考古加抖音直播/电商数据分析平台（国内业务站，避免走代理）
@@ -58,6 +58,10 @@ DOMAIN-SUFFIX,ecombdimg.com
 DOMAIN-SUFFIX,huoshanimg.com
 # 字节跳动开发者/素材图片 CDN（p3-developer.bytemaimg.com，避免落入 FINAL）
 DOMAIN-SUFFIX,bytemaimg.com
+# 字节跳动火山引擎视频点播授权与官方商业 CDN（vod-license-m.volccdn.com，非 PCDN，避免落入 FINAL 走代理）
+DOMAIN-SUFFIX,volccdn.com
+# 字节跳动账号通行证头像与静态图片 CDN（p9-passport.byteacctimg.com，非隐私上报，避免落入 FINAL）
+DOMAIN-SUFFIX,byteacctimg.com
 
 # DiDi
 # 滴滴出行历史业务与调度域名（避免走代理）
@@ -112,3 +116,9 @@ DOMAIN-SUFFIX,komect.com
 DOMAIN-SUFFIX,meishesdk.com
 # 华数 TV 国内接口（api.xsj.wasu.tv，避免落入 FINAL）
 DOMAIN-SUFFIX,wasu.tv
+# 招商证券移动办公核心业务域（yd.cmzq-office.com，单小时 49 次落入 FINAL 误走代理，非 PCDN/埋点）
+DOMAIN-SUFFIX,cmzq-office.com
+# 金山 WPS 官方静态资源与文档缓存 CDN（qn.cache.wpscdn.com，避免落入 FINAL 走代理）
+DOMAIN-SUFFIX,wpscdn.com
+# 中国移动超级 SIM 卡硬件认证与密钥服务（qkms.cmccsim.com，运营商官方认证服务，避免落入 FINAL）
+DOMAIN-SUFFIX,cmccsim.com
